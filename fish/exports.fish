@@ -20,3 +20,8 @@ set -gx LANG en_US.UTF-8
 
 set -gx FZF_DEFAULT_OPTS '--layout=reverse --border=bold --border=rounded --margin=3% --color=dark'
 set -gx FZF_DEFAULT_COMMAND 'fd --type f'
+
+set -gx SSL_CERT_FILE /opt/homebrew/etc/ca-certificates/cert.pem
+set -gx CURL_CA_BUNDLE /opt/homebrew/etc/ca-certificates/cert.pem
+set -gx REQUESTS_CA_BUNDLE /opt/homebrew/etc/ca-certificates/cert.pem
+set -gx NODE_EXTRA_CA_CERTS /opt/homebrew/etc/ca-certificates/cert.pem

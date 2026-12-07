@@ -13,6 +13,8 @@ export MANPAGER='less -X'
 
 export STARSHIP_CONFIG=$HOME/.config/starship/starship.toml
 
+export PI_CODING_AGENT_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/pi"
+
 # Avoid issues with `gpg` as installed via Homebrew.
 # https://stackoverflow.com/a/42265848/96656
 GPG_TTY=$(tty)

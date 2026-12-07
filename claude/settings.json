@@ -56,7 +56,10 @@
       "Bash(git push:*)",
       "Read(**)"
     ],
-    "deny": ["Bash(rm -rf:*)", "Read(**/.env*)"]
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Read(**/.env*)"
+    ]
   },
   "model": "sonnet",
   "hooks": {
@@ -78,6 +81,17 @@
           {
             "type": "command",
             "command": "$DOTFILES/agents/notify.sh 'Claude finished!' Glass"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
